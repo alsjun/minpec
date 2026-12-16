@@ -80,9 +80,9 @@
     "member": "건아",
     "account": "건아",
     "itemLevel": 1787.5,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 8924.83,
+    "combatPower": 8924.82,
     "gemEfficiency": {
      "total": 10.52,
      "median": 11.34,
@@ -119,22 +119,22 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "건2",
     "name": "기무유느기",
     "clazz": "데빌헌터",
     "lopec": {
-     "delta": 75.66,
+     "delta": 75.51,
      "median": 5435.69,
      "bestScore": 5511.35,
-     "currentScore": 5511.35
+     "currentScore": 5511.2
     },
     "member": "건아",
     "account": "건아",
     "itemLevel": 1770.83,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 5674.89,
     "gemEfficiency": {
@@ -173,24 +173,24 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "건3",
     "name": "0뀬땬쨩",
     "clazz": "기상술사",
     "lopec": {
-     "delta": -2165.0,
+     "delta": 444.84,
      "median": 4622.85,
      "bestScore": 5067.69,
-     "currentScore": 2457.85
+     "currentScore": 5067.69
     },
     "member": "건아",
     "account": "건아",
     "itemLevel": 1755.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 2944.86,
+    "combatPower": 5286.32,
     "gemEfficiency": {
      "total": 5.71,
      "median": 5.75,
@@ -227,24 +227,24 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "건4",
     "name": "아포가토시커먼",
     "clazz": "환수사",
     "lopec": {
-     "delta": 340.76,
+     "delta": 353.86,
      "median": 4230.7,
-     "bestScore": 4571.46,
-     "currentScore": 4571.46
+     "bestScore": 4584.56,
+     "currentScore": 4584.56
     },
     "member": "건아",
     "account": "건아",
-    "itemLevel": 1750.83,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "itemLevel": 1751.66,
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 4574.17,
+    "combatPower": 4587.55,
     "gemEfficiency": {
      "total": 3.58,
      "median": 5.21,
@@ -276,7 +276,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "건5",
@@ -291,7 +291,7 @@
     "member": "건아",
     "account": "건아",
     "itemLevel": 1753.33,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4766.11,
     "gemEfficiency": {
@@ -330,7 +330,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "건6",
@@ -345,7 +345,7 @@
     "member": "건아",
     "account": "건아",
     "itemLevel": 1754.16,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4041.57,
     "gemEfficiency": {
@@ -384,7 +384,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "민1",
@@ -399,7 +399,7 @@
     "member": "민준",
     "account": "민준",
     "itemLevel": 1784.16,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 6072.17,
     "gemEfficiency": {
@@ -438,7 +438,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "민2",
@@ -453,7 +453,7 @@
     "member": "민준",
     "account": "민준",
     "itemLevel": 1770.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 3328.96,
     "gemEfficiency": {
@@ -492,7 +492,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "민3",
@@ -507,7 +507,7 @@
     "member": "민준",
     "account": "민준",
     "itemLevel": 1788.33,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 8554.08,
     "gemEfficiency": {
@@ -546,7 +546,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "영1",
@@ -562,7 +562,7 @@
     "member": "영찬",
     "account": "영찬",
     "itemLevel": 1775.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 2198.65,
     "gemEfficiency": {
@@ -601,7 +601,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "영2",
@@ -616,7 +616,7 @@
     "member": "영찬",
     "account": "영찬",
     "itemLevel": 1750.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 1637.76,
     "gemEfficiency": {
@@ -645,7 +645,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "영3",
@@ -660,7 +660,7 @@
     "member": "영찬",
     "account": "영찬",
     "itemLevel": 1721.66,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 2639.64,
     "gemEfficiency": {
@@ -689,7 +689,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예1",
@@ -704,7 +704,7 @@
     "member": "예진",
     "account": "예진",
     "itemLevel": 1784.16,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 2974.26,
     "gemEfficiency": {
@@ -738,7 +738,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예2",
@@ -753,7 +753,7 @@
     "member": "예진",
     "account": "예진",
     "itemLevel": 1774.16,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 5944.17,
     "gemEfficiency": {
@@ -792,24 +792,24 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예3",
     "name": "민주원",
     "clazz": "소서리스",
     "lopec": {
-     "delta": 2.74,
+     "delta": -2543.93,
      "median": 5435.69,
      "bestScore": 5438.43,
-     "currentScore": 5438.43
+     "currentScore": 2891.76
     },
     "member": "예진",
     "account": "예진",
     "itemLevel": 1770.83,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 5316.96,
+    "combatPower": 2875.09,
     "gemEfficiency": {
      "total": 4.13,
      "median": 6.9,
@@ -846,27 +846,27 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예4",
     "name": "도토리정원",
     "clazz": "발키리",
     "lopec": {
-     "delta": 185.98,
-     "median": 4398.19,
-     "bestScore": 4584.17,
-     "currentScore": 4584.17
+     "delta": -2124.3,
+     "median": 4622.85,
+     "bestScore": 2498.55,
+     "currentScore": 2498.55
     },
     "member": "예진",
     "account": "예진",
     "itemLevel": 1756.66,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 4182.16,
+    "combatPower": 2360.16,
     "gemEfficiency": {
      "total": 7.67,
-     "median": 1.38,
+     "median": 5.75,
      "effects": [
       {
        "name": "낙인력",
@@ -900,81 +900,81 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예5",
     "name": "때굴때굴도토리",
     "clazz": "워로드",
     "lopec": {
-     "delta": 179.78,
+     "delta": -1449.37,
      "median": 4230.7,
      "bestScore": 4410.48,
-     "currentScore": 4410.48
+     "currentScore": 2781.33
     },
     "member": "예진",
     "account": "예진",
     "itemLevel": 1754.16,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 4313.75,
+    "combatPower": 3532.51,
     "gemEfficiency": {
-     "total": 3.93,
+     "total": 4.21,
      "median": 5.21,
      "effects": [
       {
-       "name": "아군 피해 강화",
-       "level": 21,
-       "effect": 1.1
+       "name": "공격력",
+       "level": 31,
+       "effect": 1.13
       },
       {
-       "name": "낙인력",
-       "level": 29,
-       "effect": 4.83
+       "name": "아군 피해 강화",
+       "level": 18,
+       "effect": 0.94
       },
       {
        "name": "추가 피해",
-       "level": 26,
-       "effect": 2.1
+       "level": 30,
+       "effect": 2.42
       },
       {
-       "name": "공격력",
+       "name": "낙인력",
        "level": 32,
-       "effect": 1.17
-      },
-      {
-       "name": "아군 공격 강화",
-       "level": 6,
-       "effect": 0.78
+       "effect": 5.33
       },
       {
        "name": "보스 피해",
        "level": 8,
        "effect": 0.66
+      },
+      {
+       "name": "아군 공격 강화",
+       "level": 2,
+       "effect": 0.26
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예6",
     "name": "타닥도토리",
     "clazz": "홀리나이트",
     "lopec": {
-     "delta": -276.45,
-     "median": 5329.56,
-     "bestScore": 5053.11,
-     "currentScore": 5053.11
+     "delta": -3548.69,
+     "median": 5435.69,
+     "bestScore": 2008.43,
+     "currentScore": 1887.0
     },
     "member": "예진",
     "account": "예진",
     "itemLevel": 1770.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 4908.68,
+    "combatPower": 1652.9,
     "gemEfficiency": {
      "total": 9.18,
-     "median": 1.65,
+     "median": 6.9,
      "effects": [
       {
        "name": "낙인력",
@@ -1003,7 +1003,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예7",
@@ -1018,7 +1018,7 @@
     "member": "예진2",
     "account": "예진",
     "itemLevel": 1755.83,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4621.31,
     "gemEfficiency": {
@@ -1052,7 +1052,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예8",
@@ -1067,7 +1067,7 @@
     "member": "예진2",
     "account": "예진",
     "itemLevel": 1752.5,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 3978.92,
     "gemEfficiency": {
@@ -1106,7 +1106,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "예9",
@@ -1121,7 +1121,7 @@
     "member": "예진2",
     "account": "예진",
     "itemLevel": 1751.66,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 2719.0,
     "gemEfficiency": {
@@ -1160,7 +1160,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "용1",
@@ -1175,7 +1175,7 @@
     "member": "용주",
     "account": "용주",
     "itemLevel": 1782.5,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 7059.09,
     "gemEfficiency": {
@@ -1214,7 +1214,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "용2",
@@ -1229,7 +1229,7 @@
     "member": "용주",
     "account": "용주",
     "itemLevel": 1760.83,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4899.88,
     "gemEfficiency": {
@@ -1268,7 +1268,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "용3",
@@ -1283,7 +1283,7 @@
     "member": "용주",
     "account": "용주",
     "itemLevel": 1765.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4858.41,
     "gemEfficiency": {
@@ -1322,7 +1322,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "용4",
@@ -1338,7 +1338,7 @@
     "member": "용주",
     "account": "용주",
     "itemLevel": 1661.16,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 1124.94,
     "gemEfficiency": {
@@ -1346,7 +1346,7 @@
      "median": 0.0,
      "effects": []
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "용5",
@@ -1370,7 +1370,7 @@
      "median": null,
      "effects": []
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "용6",
@@ -1385,7 +1385,7 @@
     "member": "용주",
     "account": "용주",
     "itemLevel": 1751.66,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4013.57,
     "gemEfficiency": {
@@ -1424,7 +1424,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "원1",
@@ -1439,7 +1439,7 @@
     "member": "원규",
     "account": "원규",
     "itemLevel": 1800.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 9553.05,
     "gemEfficiency": {
@@ -1473,24 +1473,24 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "원2",
     "name": "그때의워붕이",
     "clazz": "워로드",
     "lopec": {
-     "delta": -278.12,
+     "delta": -254.09,
      "median": 5917.65,
-     "bestScore": 5639.53,
-     "currentScore": 5639.53
+     "bestScore": 5663.56,
+     "currentScore": 5663.56
     },
     "member": "원규",
     "account": "원규",
     "itemLevel": 1776.66,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 5613.35,
+    "combatPower": 5637.63,
     "gemEfficiency": {
      "total": 6.81,
      "median": 7.78,
@@ -1527,24 +1527,24 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "원3",
     "name": "화현석",
     "clazz": "가디언나이트",
     "lopec": {
-     "delta": 161.58,
+     "delta": 171.78,
      "median": 4622.85,
-     "bestScore": 4784.43,
-     "currentScore": 4784.43
+     "bestScore": 4794.63,
+     "currentScore": 4794.63
     },
     "member": "원규",
     "account": "원규",
-    "itemLevel": 1756.66,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "itemLevel": 1757.5,
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 4966.29,
+    "combatPower": 4977.13,
     "gemEfficiency": {
      "total": 6.65,
      "median": 5.75,
@@ -1581,24 +1581,24 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "원4",
     "name": "작서현",
     "clazz": "블레이드",
     "lopec": {
-     "delta": 465.2,
+     "delta": 486.77,
      "median": 4230.7,
-     "bestScore": 4695.9,
-     "currentScore": 4695.9
+     "bestScore": 4717.47,
+     "currentScore": 4717.47
     },
     "member": "원규",
     "account": "원규",
     "itemLevel": 1754.16,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 4774.93,
+    "combatPower": 4797.1,
     "gemEfficiency": {
      "total": 4.94,
      "median": 5.21,
@@ -1630,7 +1630,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "원5",
@@ -1645,7 +1645,7 @@
     "member": "원규",
     "account": "원규",
     "itemLevel": 1755.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4542.95,
     "gemEfficiency": {
@@ -1674,7 +1674,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "원6",
@@ -1689,7 +1689,7 @@
     "member": "원규",
     "account": "원규",
     "itemLevel": 1751.66,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4441.39,
     "gemEfficiency": {
@@ -1718,7 +1718,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "유1",
@@ -1733,7 +1733,7 @@
     "member": "유한",
     "account": "유한",
     "itemLevel": 1785.83,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 7751.85,
     "gemEfficiency": {
@@ -1772,7 +1772,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "유2",
@@ -1787,7 +1787,7 @@
     "member": "유한",
     "account": "유한",
     "itemLevel": 1771.66,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 5863.77,
     "gemEfficiency": {
@@ -1821,7 +1821,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "유3",
@@ -1836,9 +1836,9 @@
     "member": "유한",
     "account": "유한",
     "itemLevel": 1775.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
-    "combatPower": 5661.79,
+    "combatPower": 5661.81,
     "gemEfficiency": {
      "total": 4.42,
      "median": 7.78,
@@ -1875,7 +1875,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "유4",
@@ -1890,7 +1890,7 @@
     "member": "유한",
     "account": "유한",
     "itemLevel": 1760.83,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 5257.36,
     "gemEfficiency": {
@@ -1929,7 +1929,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "유5",
@@ -1944,7 +1944,7 @@
     "member": "유한",
     "account": "유한",
     "itemLevel": 1763.33,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 5198.79,
     "gemEfficiency": {
@@ -1983,7 +1983,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "유6",
@@ -1998,7 +1998,7 @@
     "member": "유한",
     "account": "유한",
     "itemLevel": 1735.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 3543.69,
     "gemEfficiency": {
@@ -2027,7 +2027,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "은1",
@@ -2042,7 +2042,7 @@
     "member": "은수",
     "account": "은수",
     "itemLevel": 1755.83,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 4637.51,
     "gemEfficiency": {
@@ -2081,7 +2081,7 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    },
    {
     "code": "은2",
@@ -2096,7 +2096,7 @@
     "member": "은수",
     "account": "은수",
     "itemLevel": 1730.0,
-    "updatedAt": "2026-12-15T14:55:54.418711+00:00",
+    "updatedAt": "2026-12-16T09:09:03.533144+00:00",
     "lopecError": null,
     "combatPower": 2384.57,
     "gemEfficiency": {
@@ -2125,10 +2125,10 @@
       }
      ]
     },
-    "lopecUpdatedAt": "2026-12-15T14:55:54.418711+00:00"
+    "lopecUpdatedAt": "2026-12-16T09:09:03.533144+00:00"
    }
   ],
-  "updated_at": "2026-12-15T14:55:54.418711+00:00"
+  "updated_at": "2026-12-16T09:09:03.533144+00:00"
  },
  {
   "key": "settings",
